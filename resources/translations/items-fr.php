@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 /*
  * Les libellés des points du certificat de conformité : annexe VIII du règlement (UE) 2020/683, version consolidée du
- * 1er janvier 2024, sans les points de suite pour les valeurs ni les notes, plus le point 48.3 du règlement d’exécution
- * (UE) 2025/1706. Les unités figurent avec les valeurs.
+ * 29 novembre 2026, sans les points de suite pour les valeurs ni les notes. Les unités figurent avec les valeurs.
  */
 
 return [

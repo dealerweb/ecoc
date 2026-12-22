@@ -3710,7 +3710,7 @@ return [
       'format' => 'TyreTypeCode',
       'unit' => '',
       'values' => [
-        'AS' => 'All Seasons',
+        'AS' => 'All seasons',
         'C' => 'Light commercial vehicle tyre',
         'CP' => 'Special tyre for motor caravans',
         'DP' => 'Dual Purpose',

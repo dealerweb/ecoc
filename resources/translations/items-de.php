@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 /*
  * Die Bezeichnungen der Punkte der Übereinstimmungsbescheinigung: Anhang VIII der Verordnung (EU) 2020/683, konsolidierte
- * Fassung vom 1. Januar 2024, ohne die Punkte für die Werte und ohne die Fußnoten, dazu Punkt 48.3 aus der
- * Durchführungsverordnung (EU) 2025/1706. Die Einheiten stehen bei den Werten.
+ * Fassung vom 29. November 2026, ohne die Punkte für die Werte und ohne die Fußnoten. Die Einheiten stehen bei den Werten.
  */
 
 return [

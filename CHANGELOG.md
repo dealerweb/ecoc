@@ -7,6 +7,18 @@ part of the public API and may change in any release.
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-22
+
+### Changed
+
+- The fields of IVI 2.0 follow version 3.3 of its message book, no longer version 3.1. The schema has not changed, and a document
+  shows only one difference: the English text of the type of tyre `AS`, now "All seasons".
+
+### Security
+
+- FPDI 2.6.12 is the minimum. Up to 2.6.10 a prepared PDF could keep its reader busy forever or exhaust the memory
+  (GHSA-xpmm-53f7-7x9j, GHSA-63p4-h685-pcv4). A data set never reached that: the package reads only the PDF it has just made.
+
 ## [1.1.1] - 2026-11-06
 
 ### Fixed
@@ -81,7 +93,8 @@ First public release.
 - `CodeLists`: what the codes of a data set mean, in German, English and French, and the title and the unit of a field.
 - Runnable examples with fictional data sets (`examples/`).
 
-[Unreleased]: https://github.com/dealerweb/ecoc/compare/v1.1.1...main
+[Unreleased]: https://github.com/dealerweb/ecoc/compare/v1.1.2...main
+[1.1.2]: https://github.com/dealerweb/ecoc/releases/tag/v1.1.2
 [1.1.1]: https://github.com/dealerweb/ecoc/releases/tag/v1.1.1
 [1.1.0]: https://github.com/dealerweb/ecoc/releases/tag/v1.1.0
 [1.0.0]: https://github.com/dealerweb/ecoc/releases/tag/v1.0.0

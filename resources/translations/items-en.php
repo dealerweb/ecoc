@@ -4,8 +4,7 @@ declare(strict_types=1);
 
 /*
  * The labels of the items of the certificate of conformity: Annex VIII of Regulation (EU) 2020/683, consolidated version
- * of 1 January 2024, without the dots for the values and without the notes, and item 48.3 from Implementing Regulation
- * (EU) 2025/1706. The units stand with the values.
+ * of 29 November 2026, without the dots for the values and without the notes. The units stand with the values.
  */
 
 return [

@@ -135,7 +135,7 @@ one sheet; a longer one takes more sheets, which are laid into each other.
   data set, marking each field it takes. What is left over becomes "further data": a new field can land in the wrong place,
   but it cannot get lost.
 - **The field catalogues** come from the IVI message book (version 1.11) and, for IVI 2.0, from its schema of 2026-09-28 and its
-  message book (version 3.1), the labels from the regulations of the EU: see `NOTICE` and `resources/messagebook/SOURCE.md`. The
+  message book (version 3.3), the labels from the regulations of the EU: see `NOTICE` and `resources/messagebook/SOURCE.md`. The
   examples of the official eCoC portal are valid against that schema and come out whole.
 - **The PDF** is made by dompdf with remote files, PHP and JavaScript switched off, in the font DejaVu Sans that comes
   with it; the sheets of the booklet by FPDI, which places the finished A5 pages as vector graphics.

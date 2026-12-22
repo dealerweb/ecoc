@@ -14,14 +14,13 @@ fields of IVI 1.x. The titles of the rare fields in `resources/translations/fiel
 the codes. The rows of the document name these fields as well (`resources/layout/certificate.php`).
 
 - On the portal of EUCARIS for the eCoC, https://ecoc.eucaris.net/documentation: XML schema of IVI 2.0 of 2026-09-28, message
-  book in Excel format, version 3.1, overview of the transition from IVI 1.x to 2.0, version 2.6
+  book in Excel format, version 3.3, overview of the transition from IVI 1.x to 2.0, version 2.6
 
 ## The labels: the regulations of the European Union
 
 - Numbered items (`resources/translations/items-*.php`): Annex VIII of Commission Implementing Regulation (EU) 2020/683, in
-  the consolidated version of 2024-01-01:
-  https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02020R0683-20240101 (`EN`, `FR` in place of `DE`), and item 48.3
-  from Commission Implementing Regulation (EU) 2025/1706: https://eur-lex.europa.eu/eli/reg_impl/2025/1706/oj
+  the consolidated version of 2026-11-29:
+  https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02020R0683-20261129 (`EN`, `FR` in place of `DE`)
 - Types of bodywork and special purposes (`resources/translations/codes-*.php`): Annex I of Regulation (EU) 2018/858, in the
   consolidated version of 2026-08-02:
   https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02018R0858-20260802
